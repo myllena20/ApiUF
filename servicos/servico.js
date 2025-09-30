@@ -1,4 +1,4 @@
-import colecaoUf from "./dados/dados.js";
+import colecaoUf from "../dados/dados.js";
 
 // Retorna toda coleção
 export const buscarUfs = () => {
